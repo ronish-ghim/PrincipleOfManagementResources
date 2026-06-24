@@ -662,6 +662,7 @@
       { file: 'quick-revision-card.md', label: 'Quick Revision Card', g: 'supp' },
     ];
     const allFiles = [...notes, ...supplements];
+    const basePath = location.pathname.includes('/Notes/') ? '' : 'Notes/';
 
     // ======================== SIDEBAR ========================
     function buildSidebar() {
@@ -687,7 +688,7 @@
     async function fetchContent(file) {
       if (contentCache[file]) return contentCache[file];
       try {
-        const res = await fetch(file);
+        const res = await fetch(basePath + file);
         if (!res.ok) throw new Error(`HTTP ${res.status}`);
         const text = await res.text();
         contentCache[file] = text;
@@ -965,7 +966,7 @@
       document.querySelectorAll('#tocLinks a').forEach(a => a.classList.remove('active'));
 
       try {
-        const res = await fetch(file);
+        const res = await fetch(basePath + file);
         if (!res.ok) throw new Error(`HTTP ${res.status}`);
         const md = await res.text();
         const html = marked.parse(md);
