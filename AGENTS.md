@@ -1,38 +1,67 @@
 # PoM — Principles of Management (MGT411)
 
-Academic notes repo for TU BSc CSIT Semester VII.
+Academic notes repo for TU BSc CSIT Semester VII. No build system, CI, tests, or linters — pure markdown.
 
 ## Layout
 
-- `plan.md` — blueprint for note generation (template, source map, rules)
-- `syllabus.md` — official TU syllabus (unit contents, hours); verify generated notes against this
-- `Mohan_sir_notes/` — PDF source material (14 PDFs)
-- `Notes/` — generated markdown output (16 files)
+| Path | Purpose |
+|------|---------|
+| `syllabus.md` | Canonical unit contents & hour allocations — verify notes against this |
+| `plan.md` | Template, source maps, content rules, implementation order — read first |
+| `Mohan_sir_notes/` | 14 PDF source files |
+| `Notes/` | 16 generated markdown files (12 units + toc, glossary, mindmap, cheatsheet) |
+
+## Source → Unit Mapping
+
+| Unit | Source PDFs |
+|------|-------------|
+| 1 | `Unit - 1 The Nature of Organization.pdf` |
+| 2 | `Unit - 2 Introduction to Management.pdf` + `Unit 1 Principles of Management.pdf` |
+| 3 | `Unit - 3 Evolution of Management Thought.pdf` + `Unit 2 Perspectives of Management SC.pdf` |
+| 4 | `Unit - 4 Environmental Context of Management.pdf` |
+| 5 | `Unit 3 Planning.pdf` + `Problem Solving.pdf` |
+| 6 | `unit 4 Organizing BCA.pdf` + `Mechanistic vs Organic Structure.pdf` |
+| 7, 8, 9 | all split from `unit 5 Leading.pdf` (Leadership & Groups / Motivation / Communication sections) |
+| 10 | `Unit 6 Controlling.pdf` |
+| 11 | No dedicated PDF — derive from syllabus |
+| 12 | `Unit - 12 Management Trends and Scenario in Nepal.pdf` |
 
 ## Workflow
 
-1. Read `plan.md` first — it maps every unit to its source PDF(s) and defines the template.
-2. Generate/update notes in `Notes/unit-XX-*.md` following the template in `plan.md`.
-3. Cross-reference source PDFs: Units 7,8,9 all split from `unit 5 Leading.pdf`; Units 2 and 3 draw from multiple PDFs.
-4. Update supplementary files in `Notes/` after unit changes: `toc.md`, `glossary.md`, `mindmap.md`, `cheatsheet.md`.
+1. Read `plan.md` first — template, source maps, implementation order.
+2. Generate/update notes at `Notes/unit-XX-slug.md` following the template in `plan.md`.
+3. Cross-reference the source PDFs above when extracting content.
+4. After any unit change, update all 4 supplementaries: `toc.md`, `glossary.md`, `mindmap.md`, `cheatsheet.md`.
 
-## Content Rules (from plan.md)
+## Note Template (from plan.md)
 
-- Definitions as blockquotes with attribution (`> "..." — Author`)
-- Bold key terms on first mention
-- No inline HTML — pure markdown only
-- Nepal context (Units 4, 12) in separate sections with local examples
-- Use mermaid/ASCII for diagrams, markdown tables for comparisons
+```
+# Unit X: Title  *(N Hrs.)*
 
-## Key Files
+## Syllabus Coverage
+> (exact syllabus line from syllabus.md)
 
-| File | Purpose |
-|------|---------|
-| `syllabus.md` | Canonical unit contents & hour allocations |
-| `plan.md` | Template, source maps, content rules, implementation order |
-| `Notes/toc.md` | Table of contents linking all unit notes |
-| `Notes/cheatsheet.md` | Quick reference per unit |
-| `Notes/glossary.md` | Key terms glossary |
-| `Notes/mindmap.md` | Concept mind map |
+## Key Concepts / Main Topics [H2]
+### Subtopic [H3]
+- definitions, key points, examples/diagrams
 
-No build system, package manager, CI, tests, or linters.
+## Summary Table (where applicable)
+## Review Questions
+## Key Terms (glossary table)
+```
+
+## Content Rules
+
+- **Definitions** — blockquotes with attribution (`> "..." — Author`)
+- **Key terms** — **bold** on first mention
+- **No inline HTML** — pure markdown only
+- **Nepal context** (Units 4, 12) — separate sections with local examples
+- **Diagrams** — mermaid or ASCII; **Tables** — markdown for comparisons
+- **Theories** — present as: concept → key proponents → main ideas → contributions → limitations
+
+## Source PDF Quirks
+
+- `unit 5 Leading.pdf` is the only multi-topic PDF — split by section across Units 7, 8, 9
+- `Problem Solving.pdf` and `Mechanistic vs Organic Structure.pdf` are supplementary sub-topic PDFs for Units 5 and 6
+- Unit 11 has no PDF source — derive content from syllabus and textbook
+- 3 textbook PDFs at repo root (`Management - principles and practices`, `POM - Management-by-Ricky-W.-GRiffin.pdf`, `Principles Of Management`) are backup references, not primary sources

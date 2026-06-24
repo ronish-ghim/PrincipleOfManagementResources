@@ -25,16 +25,15 @@ Shows how the 12 units connect into an integrated framework.
 │  │  └──────────┘   └──────────┘   └──────────┘   └──────────┘   │  │
 │  │       │              │              │              │          │  │
 │  │       ▼              ▼              ▼              ▼          │  │
-│  │  • Strategic       • Dept.      • Leadership   • Standards   │  │
-│  │  • Tactical        • Authority  │  (Unit 7)    • Measure     │  │
-│  │  • Operational     • Delegation ├─ Motivation  • Compare     │  │
-│  │  • SWOT            • Central/   │  (Unit 8)    • Correct     │  │
-│  │  • Decision Making   Decentrl   ├─ Communic.   • TQM         │  │
-│  │  • Problem Solving • Mechanistic│  (Unit 9)    • Deming      │  │
-│  │                    ↓ Organic    │              │             │  │
-│  │                    • Structures │  Groups       │             │  │
-│  │                    │ Modern     │  Conflict     │             │  │
-│  │                    │ forms      │  Motivation   │             │  │
+│  │  • Strategic      • Dept.        • Leadership    • Standards  │  │
+│  │  • Tactical       • Authority    • (U7)          • Measure    │  │
+│  │  • Operational    • Delegation   • Motivation    • Compare    │  │
+│  │  • SWOT           • Central/Dec. • (U8)          • Correct    │  │
+│  │  • Decision-Mkg   • Mechanistic  • Communic.     • TQM        │  │
+│  │  • Problem-Solv.  ↓ Organic     • (U9)          • Deming     │  │
+│  │                   • Structures   • Groups                     │  │
+│  │                   • Modern forms • Conflict                   │  │
+│  │                                  • Motivation                 │  │
 │  └───────────────────────────────────────────────────────────────┘  │
 └─────────────────────────────────────────────────────────────────────┘
                                 │
@@ -61,7 +60,7 @@ Unit 1: The Organization (what is being managed)
 Unit 2: Management Basics (who manages, what they do)
        │
        ▼
-Unit 3: Evolution of Thought (how we got here — theories behind practice)
+Unit 3: Evolution of Thought (theories behind practice)
        │
        ▼
 Unit 4: Environment (context in which all management happens)
